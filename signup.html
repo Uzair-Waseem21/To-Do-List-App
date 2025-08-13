@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+    <div class="form-container">
+        <!-- ✅ Welcome Message -->
+        <h2 style="text-align: center; margin-bottom: 20px;">Welcome to Sign-up Page</h2>
+
+        <form>
+            <label for="name">Username</label>
+            <input type="text" name="name" id="name" placeholder="Username...">
+
+            <label for="mail">Email</label>
+            <input type="email" name="email" id="mail" placeholder="Enter your e-mail...">
+
+            <label for="pass">Password</label>
+            <input type="password" name="password" id="pass" placeholder="Enter your password...">
+
+            <button type="submit" id="Signup">Sign Up</button>
+        </form>
+
+        <p id="msg"></p>
+
+        <div id="successPopup" class="popup">
+            <div class="popup-content">
+                <p>Sign up successful!</p>
+                <button onclick="goToLogin()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ JS file at bottom -->
+    <script src="signup.js"></script>
+</body>
+
+
+</html>

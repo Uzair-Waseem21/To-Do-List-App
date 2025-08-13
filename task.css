@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f2;
+    color: #2d2d2d;
+}
+
+/* --- Navbar --- */
+nav {
+    background-color: #3a6351;
+    padding: 15px 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav h2 {
+    font-size: 28px;
+    color: white;
+    margin-right: 20px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-btn {
+    background-color: #a5c9a5;
+    color: #2d2d2d;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.nav-btn:hover {
+    background-color: #8bbd8b;
+}
+
+.logout-btn {
+    background-color: #f67280;
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #e05263;
+}
+
+/* --- Greetings --- */
+.greet {
+    margin: 30px 0 10px;
+    text-align: center;
+}
+
+#greetings {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+/* --- Task Section --- */
+#Task {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+#AddTask,
+.add-task-btn {
+    background-color: #3a6351;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20px;
+}
+
+#AddTask:hover,
+.add-task-btn:hover {
+    background-color: #2e4d3f;
+}
+
+#Task ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* --- Task Card --- */
+.task-card {
+    background-color: #ffffff;
+    border-left: 6px solid #3a6351;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-5px);
+    background-color: #f4fdfb;
+}
+
+.task-card h4 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.task-card p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.4;
+     margin-bottom: 10px;
+
+}
+
+/* --- Task Buttons --- */
+.task-card button {
+    padding: 6px 12px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+.edit-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #388E3C;
+}
+
+/* --- Popup --- */
+#customPopup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 30px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+}
+
+#customPopup h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #2d2d2d;
+}
+
+#customPopup input,
+#customPopup textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+}
+
+#customPopup input:focus,
+#customPopup textarea:focus {
+    border-color: #3a6351;
+}
+
+#customPopup button {
+    padding: 10px 18px;
+    margin: 5px 5px 0 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#customPopup button:first-of-type {
+    background-color: #3a6351;
+    color: white;
+}
+
+#customPopup button:last-of-type {
+    background-color: #ddd;
+    color: #333;
+}
+
+#popupOverlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    backdrop-filter: blur(6px);
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 9998;
+}
+@media (max-width: 768px) {
+    nav .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    #greetings {
+        font-size: 28px;
+    }
+
+    #Task ul {
+        padding: 0 20px;
+    }
+}

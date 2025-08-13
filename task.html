@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Notes
+    </title>
+    <link rel="stylesheet" href="task.css">
+</head>
+
+<body>
+    <nav>
+        <h2>ToDo list Website</h2>
+        <div class="nav-right">
+            <button id="goHome" class="nav-btn">Home</button>
+            <a href="login.html" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+    <div class="greet">
+        <p id="greetings"></p>
+    </div>
+    <div id="Task">
+        <button id="AddTask">Add Task</button>
+        <ul id="list">
+
+        </ul>
+    </div>
+    <div id="customPopup" style="display: none;" class="popup">
+        <div class="popup-content">
+            <h3>Add New Task</h3>
+            <input type="text" id="taskTitle" placeholder="Enter Title" />
+            <textarea id="taskDescription" placeholder="Enter Task"></textarea>
+            <div class="popup-buttons">
+                <button id="saveTask">Save</button>
+                <button id="cancelTask">Cancel</button>
+            </div>
+        </div>
+    </div>
+    <div id="popupOverlay"></div>
+
+    <script src="task.js"></script>
+</body>
+
+</html>
